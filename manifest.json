@@ -1,0 +1,19 @@
+{
+  "name": "五年级语数伴学 · 嘉兴版",
+  "short_name": "五年级伴学",
+  "description": "面向小学五年级（统编版语文 + 人教版数学）的 iPad 互动学习与期末复习工具",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F0",
+  "theme_color": "#2F6F5E",
+  "orientation": "any",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

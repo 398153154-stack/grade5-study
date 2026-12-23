@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2F6F5E"/>
+      <stop offset="100%" stop-color="#24537A"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="82" y="96" width="348" height="320" rx="40" fill="#FAF7F0"/>
+  <line x1="256" y1="120" x2="256" y2="392" stroke="#E4DDD0" stroke-width="6" stroke-dasharray="10 10"/>
+  <text x="168" y="274" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="112" font-weight="700" fill="#2F6F5E" text-anchor="middle">五</text>
+  <text x="344" y="268" font-family="Georgia, serif" font-size="88" font-weight="700" fill="#2D5DA1" text-anchor="middle">∑+</text>
+  <text x="168" y="346" font-family="PingFang SC, sans-serif" font-size="38" font-weight="600" fill="#6B7280" text-anchor="middle">语文</text>
+  <text x="344" y="346" font-family="PingFang SC, sans-serif" font-size="38" font-weight="600" fill="#6B7280" text-anchor="middle">数学</text>
+  <circle cx="408" cy="112" r="44" fill="#F59E0B"/>
+  <text x="408" y="128" font-family="sans-serif" font-size="48" fill="#FFFFFF" text-anchor="middle">★</text>
+</svg>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="五年级伴学" />
+  <meta name="theme-color" content="#2F6F5E" />
+  <title>五年级语数伴学 · 统编语文 & 人教数学</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Left / Bottom Navigation -->
+    <nav class="side-nav" aria-label="主导航">
+      <div class="brand">
+        <img src="./icon.svg" alt="应用图标" class="brand-icon" />
+        <div class="brand-text">
+          <strong>五年级伴学</strong>
+          <span>统编语文 · 人教数学</span>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <button class="nav-btn active" data-view="home">
+          <span class="nav-ico">🏠</span>
+          <span class="nav-label">今日学习</span>
+        </button>
+        <button class="nav-btn" data-view="math">
+          <span class="nav-ico">📐</span>
+          <span class="nav-label">数学</span>
+        </button>
+        <button class="nav-btn" data-view="chinese">
+          <span class="nav-ico">📖</span>
+          <span class="nav-label">语文</span>
+        </button>
+        <button class="nav-btn" data-view="mistakes">
+          <span class="nav-ico">📌</span>
+          <span class="nav-label">错题本</span>
+          <span class="badge hidden" id="mistake-badge">0</span>
+        </button>
+        <button class="nav-btn" data-view="parent">
+          <span class="nav-ico">⚙️</span>
+          <span class="nav-label">家长与打印</span>
+        </button>
+      </div>
+
+      <div class="nav-stats">
+        <div class="stat-pill" title="连续打卡天数">
+          <span>🔥</span><strong id="nav-streak">0</strong><span>天</span>
+        </div>
+        <div class="stat-pill" title="累计星星">
+          <span>⭐</span><strong id="nav-stars">0</strong>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content Viewport -->
+    <main class="main-content" id="main-content">
+      <!-- Views rendered dynamically by js/app.js -->
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Print Area (hidden on screen, shown when printing A4 worksheets) -->
+  <div id="print-area" class="print-area"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
